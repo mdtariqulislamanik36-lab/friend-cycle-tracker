@@ -1,0 +1,7 @@
+{
+  "name": "Friend Cycle Tracker",
+  "description": "A modern investment tracking platform for group investment projects in Bangladesh, featuring project management, member ledgers, and automated financial reporting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
